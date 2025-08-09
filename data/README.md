@@ -1,0 +1,1 @@
+Demo shop data stored here. Replace with DB in production.
